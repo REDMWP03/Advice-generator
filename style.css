@@ -1,0 +1,83 @@
+:root {
+  font-size: 18px;
+  --Blue-200: hsl(193, 38%, 86%);
+  --Green-300: hsl(150, 100%, 66%);
+  --Blue-600: hsl(217, 19%, 38%);
+  --Blue-900: hsl(217, 19%, 24%);
+  --Blue-950: hsl(218, 23%, 16%);
+}
+
+*,
+*::before {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  outline: none;
+  border: none;
+
+}
+
+body {
+  background-color: var(--Blue-950);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  min-height: 100vh;
+  font-family: Helvetica, sans-serif;
+}
+
+main {
+  width: 90%;
+  max-width: 400px;
+  color: var(--Blue-200);
+  padding: 24px;
+  background-color: var(--Blue-900);
+  text-align: center;
+  border-radius: 10px;
+  min-height: 270px;
+  position: relative;
+  box-shadow: 0px 3px 25px rgba(0, 0, 0, .3);
+}
+
+picture,
+img {
+  width: 100%;
+}
+
+p {
+  padding: 20px 0;
+}
+
+h1 {
+  font-size: 1.2rem;
+  color: var(--Green-300)
+}
+
+button {
+  background-color: var(--Green-300);
+  padding: 12px;
+  text-align: center;
+  border-radius: 50px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: absolute;
+  left: 50%;
+  bottom: -9%;
+  transform: translateX(-50%);
+  transition: .3 ease-in-out;
+}
+
+button:hover {
+  box-shadow: 0px 0px 25px var(--Green-300);
+}
+
+button img {
+  width: auto;
+}
+
+.divider {
+  margin-top: 15px;
+
+}
